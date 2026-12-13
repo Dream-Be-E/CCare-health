@@ -1,0 +1,301 @@
+{
+  "version": 1,
+  "updated_at": "2026-06-23T00:00:00",
+  "hospitals": {
+    "河北医科大学第二医院": {
+      "name": "河北医科大学第二医院",
+      "city": "石家庄",
+      "level": "三级甲等",
+      "address": "石家庄市新华区和平西路215号",
+      "phone": "0311-66002999",
+      "website": "https://www.hb2h.com/",
+      "directory_url": "https://www.xhqsjz.gov.cn/columns/42a20f85-e887-4e4e-ad12-f3d512aef0ca/202602/26/b746ef2d-aede-4544-bd37-2328540552c1.html",
+      "public_account": "河北医科大学第二医院",
+      "appointment_method": "微信搜索「河北医科大学第二医院」公众号预约，或通过官网 https://www.hb2h.com/ 预约",
+      "departments": {
+        "神经内科": {
+          "name": "神经内科",
+          "department_page": "https://www.hb2h.com/ksdh/nk/sjnk.htm",
+          "experts": [],
+          "source": "预置数据",
+          "updated_at": "2026-06-23"
+        }
+      },
+      "source": "预置数据",
+      "updated_at": "2026-06-23"
+    },
+    "河北省人民医院": {
+      "name": "河北省人民医院",
+      "city": "石家庄",
+      "level": "三级甲等",
+      "address": "石家庄市新华区和平西路348号",
+      "phone": "0311-85989696",
+      "website": "https://www.hbpphosp.cn",
+      "directory_url": "https://www.hbpphosp.cn/",
+      "public_account": "河北省人民医院医疗服务平台",
+      "appointment_method": "微信搜索「河北省人民医院医疗服务平台」公众号预约，或通过官网 https://www.hbpphosp.cn 预约",
+      "departments": {
+        "神经内科": {
+          "name": "神经内科",
+          "department_page": "https://www.hbpphosp.cn/jk/index/departmentAll?labelId=9",
+          "experts": [],
+          "source": "预置数据",
+          "updated_at": "2026-06-23"
+        }
+      },
+      "source": "预置数据",
+      "updated_at": "2026-06-23"
+    },
+    "河北医科大学第一医院": {
+      "name": "河北医科大学第一医院",
+      "city": "石家庄",
+      "level": "三级甲等",
+      "address": "石家庄市裕华区东岗路89号",
+      "phone": "0311-85917000",
+      "website": "http://www.jyyy.com.cn",
+      "public_account": "河北医科大学第一医院",
+      "appointment_method": "微信搜索「河北医科大学第一医院」公众号预约，或通过官网预约",
+      "departments": {
+        "神经内科": {
+          "name": "神经内科",
+          "department_page": "",
+          "experts": [],
+          "source": "预置数据",
+          "note": "河北省神经医学中心，以脑病诊疗为特色",
+          "updated_at": "2026-06-23"
+        }
+      },
+      "source": "预置数据",
+      "updated_at": "2026-06-23"
+    },
+    "河北医科大学第三医院": {
+      "name": "河北医科大学第三医院",
+      "city": "石家庄",
+      "level": "三级甲等",
+      "address": "石家庄市自强路139号",
+      "phone": "0311-88603908",
+      "website": "https://www.cthhmu.com",
+      "public_account": "河北医科大学第三医院",
+      "appointment_method": "微信搜索「河北医科大学第三医院」公众号预约，或通过官网 https://www.cthhmu.com 预约；24小时咨询：0311-88603000",
+      "departments": {
+        "神经内科": {
+          "name": "神经内科",
+          "department_page": "https://www.cthhmu.com/?index_mods-keshi_acts-photo_catid-0_id-395.html",
+          "experts": [],
+          "source": "预置数据",
+          "updated_at": "2026-06-23"
+        }
+      },
+      "source": "预置数据",
+      "updated_at": "2026-06-23"
+    },
+    "石家庄市人民医院": {
+      "name": "石家庄市人民医院",
+      "city": "石家庄",
+      "level": "三级甲等",
+      "address": "石家庄市长安区范西路36号",
+      "phone": "0311-83612320",
+      "website": "http://www.sjzsdyyy.cn",
+      "public_account": "石家庄市人民医院移动服务平台",
+      "appointment_method": "微信搜索「石家庄市人民医院移动服务平台」公众号预约",
+      "departments": {
+        "神经内科": {
+          "name": "神经内科",
+          "department_page": "",
+          "experts": [],
+          "source": "预置数据",
+          "note": "设有神经内科一至五病区",
+          "updated_at": "2026-06-23"
+        }
+      },
+      "source": "预置数据",
+      "updated_at": "2026-06-23"
+    },
+    "联勤保障部队第980医院": {
+      "name": "联勤保障部队第九八〇医院（白求恩国际和平医院）",
+      "city": "石家庄",
+      "level": "三级甲等",
+      "address": "石家庄市桥西区中山西路398号",
+      "phone": "0311-87998114",
+      "website": "",
+      "public_account": "联勤保障部队第980医院",
+      "appointment_method": "微信搜索「联勤保障部队第980医院」公众号预约；挂号室电话：0311-87978133",
+      "departments": {
+        "神经内科": {
+          "name": "神经内科",
+          "department_page": "",
+          "experts": [],
+          "source": "预置数据",
+          "updated_at": "2026-06-23"
+        }
+      },
+      "source": "预置数据",
+      "updated_at": "2026-06-23"
+    },
+    "北京协和医院": {
+      "name": "北京协和医院",
+      "city": "北京",
+      "address": "北京市东城区帅府园1号（东单院区）",
+      "directory_url": "https://www.pumch.cn/",
+      "source": "预置数据",
+      "departments": {}
+    },
+    "北京大学第一医院": {
+      "name": "北京大学第一医院",
+      "city": "北京",
+      "address": "北京市西城区西什库大街8号",
+      "directory_url": "https://www.pkufh.com/",
+      "source": "预置数据",
+      "departments": {}
+    },
+    "上海交通大学医学院附属瑞金医院": {
+      "name": "上海交通大学医学院附属瑞金医院",
+      "city": "上海",
+      "address": "上海市黄浦区瑞金二路197号",
+      "directory_url": "https://ghzyj.sh.gov.cn/nw2268/20240924/cbc4995a4e3f4fe5a6b26f6f8aa89f1a.html",
+      "source": "预置数据",
+      "departments": {}
+    },
+    "复旦大学附属中山医院": {
+      "name": "复旦大学附属中山医院",
+      "city": "上海",
+      "address": "上海市徐汇区枫林路180号",
+      "directory_url": "https://www.nhc.gov.cn/guihuaxxs/c100133/202110/dd276dc757bf4517a5c25b4096af68e1.shtml",
+      "source": "预置数据",
+      "departments": {}
+    },
+    "中山大学附属第一医院": {
+      "name": "中山大学附属第一医院",
+      "city": "广州",
+      "address": "广州市越秀区中山二路58号",
+      "directory_url": "https://wjw.gz.gov.cn/fwcx/yycx/content/post_10933851.html",
+      "source": "预置数据",
+      "departments": {}
+    },
+    "广东省人民医院": {
+      "name": "广东省人民医院",
+      "city": "广州",
+      "address": "广州市越秀区中山二路106号",
+      "directory_url": "https://www.gdghospital.org.cn/",
+      "source": "预置数据",
+      "departments": {}
+    },
+    "深圳市人民医院": {
+      "name": "深圳市人民医院",
+      "city": "深圳",
+      "address": "深圳市罗湖区东门北路1017号",
+      "directory_url": "https://www.sz.gov.cn/hospital/ssyy/rmyy/content/mpost_9370220.html",
+      "source": "预置数据",
+      "departments": {}
+    },
+    "北京大学深圳医院": {
+      "name": "北京大学深圳医院",
+      "city": "深圳",
+      "address": "深圳市福田区莲花路1120号",
+      "directory_url": "https://www.pkuszh.com.cn/",
+      "source": "预置数据",
+      "departments": {}
+    },
+    "浙江大学医学院附属第一医院": {
+      "name": "浙江大学医学院附属第一医院",
+      "city": "杭州",
+      "address": "杭州市上城区庆春路79号（庆春院区）",
+      "directory_url": "https://www.zy91.com/server/guide?category_id=126",
+      "source": "预置数据",
+      "departments": {}
+    },
+    "浙江大学医学院附属第二医院": {
+      "name": "浙江大学医学院附属第二医院",
+      "city": "杭州",
+      "address": "杭州市上城区解放路88号（解放路院区）",
+      "directory_url": "https://www.z2hospital.com/",
+      "source": "预置数据",
+      "departments": {}
+    },
+    "四川大学华西医院": {
+      "name": "四川大学华西医院",
+      "city": "成都",
+      "address": "成都市武侯区国学巷37号",
+      "directory_url": "https://www.wchscu.cn/public/hospital.html",
+      "source": "预置数据",
+      "departments": {}
+    },
+    "成都市第三人民医院": {
+      "name": "成都市第三人民医院",
+      "city": "成都",
+      "address": "成都市青羊区青龙街82号",
+      "directory_url": "https://csp.ncmi.cn/UsersInfo/UserUnit/UserUnitDetailWeb?uid=02114",
+      "source": "预置数据",
+      "departments": {}
+    },
+    "华中科技大学同济医学院附属同济医院": {
+      "name": "华中科技大学同济医学院附属同济医院",
+      "city": "武汉",
+      "address": "武汉市硚口区解放大道1095号（主院区）",
+      "directory_url": "https://ybj.wuhan.gov.cn/bsfw/ddyycx/202604/P020260420745376093637.pdf",
+      "source": "预置数据",
+      "departments": {}
+    },
+    "华中科技大学同济医学院附属协和医院": {
+      "name": "华中科技大学同济医学院附属协和医院",
+      "city": "武汉",
+      "address": "武汉市江汉区解放大道1277号（主院区）",
+      "directory_url": "https://ybj.wuhan.gov.cn/bsfw/ddyycx/202604/P020260420745376093637.pdf",
+      "source": "预置数据",
+      "departments": {}
+    },
+    "南京鼓楼医院": {
+      "name": "南京鼓楼医院",
+      "city": "南京",
+      "address": "南京市鼓楼区中山路321号",
+      "directory_url": "https://wjw.nanjing.gov.cn/njswshjhsywyh/202307/t20230707_3956297.html",
+      "source": "预置数据",
+      "departments": {}
+    },
+    "江苏省人民医院": {
+      "name": "江苏省人民医院",
+      "city": "南京",
+      "address": "南京市鼓楼区广州路300号",
+      "directory_url": "https://wjw.jiangsu.gov.cn/art/2024/7/25/art_49490_6012987.html",
+      "source": "预置数据",
+      "departments": {}
+    },
+    "中南大学湘雅医院": {
+      "name": "中南大学湘雅医院",
+      "city": "长沙",
+      "address": "长沙市开福区湘雅路87号",
+      "directory_url": "https://sthjt.hunan.gov.cn/sthjt/xxgk/xzgs/gfxm/202603/t20260302_33923991.html",
+      "source": "预置数据",
+      "departments": {}
+    },
+    "湖南省人民医院": {
+      "name": "湖南省人民医院",
+      "city": "长沙",
+      "address": "长沙市芙蓉区解放西路61号（天心阁院区）",
+      "directory_url": "https://wjw.hunan.gov.cn/wjw/xxgk/jgzn/zsjg/201611/t20161103_3418352.html",
+      "source": "预置数据",
+      "departments": {}
+    },
+    "石家庄市第三医院": {
+      "name": "石家庄市第三医院",
+      "city": "石家庄",
+      "level": "三级综合",
+      "address": "石家庄市长安区体育南大街15号",
+      "phone": "0311-85990999",
+      "website": "https://www.sjzsdsyy.cn",
+      "public_account": "石家庄市第三医院互联网医院",
+      "appointment_method": "微信小程序搜索「石家庄市第三医院互联网医院」预约",
+      "departments": {
+        "神经内科": {
+          "name": "神经内科",
+          "department_page": "",
+          "experts": [],
+          "source": "预置数据",
+          "updated_at": "2026-06-23"
+        }
+      },
+      "source": "预置数据",
+      "updated_at": "2026-06-23"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+[browser]
+gatherUsageStats = false
+
+[client]
+showSidebarNavigation = false
+toolbarMode = "minimal"
+
+[server]
+headless = true
+enableCORS = true
+enableXsrfProtection = true
+maxUploadSize = 10
+
+[theme]
+base = "light"
+primaryColor = "#267568"
+backgroundColor = "#f6f7f8"
+secondaryBackgroundColor = "#f0f5f2"
+textColor = "#253631"
+font = "sans serif"

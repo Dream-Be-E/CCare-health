@@ -1,0 +1,27 @@
+services:
+  app:
+    environment:
+      CCARE_ENV: production
+      CCARE_SYNC_HOST: 0.0.0.0
+      CCARE_SYNC_PORT: "8765"
+      CCARE_SYNC_PUBLIC_URL: "https://${CCARE_DOMAIN:?Set CCARE_DOMAIN to your hostname}"
+
+  caddy:
+    image: caddy:2-alpine
+    depends_on:
+      app:
+        condition: service_healthy
+    environment:
+      CCARE_DOMAIN: "${CCARE_DOMAIN:?Set CCARE_DOMAIN to your hostname}"
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    restart: unless-stopped
+
+volumes:
+  caddy_data:
+  caddy_config:

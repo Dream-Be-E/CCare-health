@@ -1,0 +1,19 @@
+# Only files used by the web runtime enter the build context.
+**
+!requirements.txt
+!LICENSE
+!app.py
+!config.py
+!.streamlit/config.toml
+!assets/ccare-favicon.png
+!assets/health-hologram-body-cutout.png
+!assets/health-hologram-body-mask.svg
+!assets/interface.css
+!assets/welcome.html
+!backend/*.py
+!medical_assistant/**/*.py
+!medical_assistant/data/hospital_db.json
+CCareWatch/
+**/*.jks
+**/keystore.properties
+**/agconnect-services.json

@@ -1,0 +1,11 @@
+{$CCARE_DOMAIN} {
+	encode zstd gzip
+
+	handle /v1/* {
+		reverse_proxy app:8765
+	}
+
+	handle {
+		reverse_proxy app:8080
+	}
+}
